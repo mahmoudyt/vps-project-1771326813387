@@ -1,2 +1,2 @@
-# vps-project-1771326813387
-VPS Instance - 2026-02-17T11:13:33.387Z
+# VPS Project - vps-project-1771326813387
+Password: hieudz
